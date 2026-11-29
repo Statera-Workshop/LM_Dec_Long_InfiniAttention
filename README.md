@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_long_infiniattention)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Long_InfiniAttention
 
 InfiniAttention - Long family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.683 -> 0.007 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.612 / test 1.614 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.607 / test 1.605 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.611 / test 1.606 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.496 / test 1.505 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 520 MB, inference 42 MB
 - Peak GPU memory at length 8192 (batch 1): train 1944 MB, inference 46 MB
